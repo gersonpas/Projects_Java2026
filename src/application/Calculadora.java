@@ -34,7 +34,7 @@ public class Calculadora extends Application {
         VBox.setVgrow(display, Priority.NEVER);
         root.getChildren().add(display);
 
-        // Layout dos botoes
+        // Layout dos botoes e Grade 
         GridPane grid = new GridPane();
         grid.setHgap(10);
         grid.setVgap(10);
